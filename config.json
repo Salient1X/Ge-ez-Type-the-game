@@ -1,0 +1,22 @@
+{
+    "lives": {
+        "🔰Rookie": 6, 
+        "🎮Veteran": 4, 
+        "🗿Elite": 3, 
+        "🍄Fun Mode": 999
+    },
+    "points": {
+        "🔰Rookie": 10, 
+        "🎮Veteran": 30, 
+        "🗿Elite": 50, 
+        "🍄Fun Mode": 10
+    },
+    "rewards": {
+        "100": "Noice! 💅", "300": "Great work!👏", "500": "Let him cook!🔥", 
+        "750": "You're slaying! ⚡", "900": "Almost there, daddy! 🤩", "1000": "We've hit 1k! 🏁"
+    },
+    "game_overs": [
+        "Shit happens, bro 💩", "Ha, you lose, bud 🥀", "You suck ahh lol 😂", 
+        "ይበቃል በያ👁👄👁", "It's over, champ ❗️", "ምጽም 💀", "Finito 😣"
+    ]
+}
